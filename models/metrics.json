@@ -1,0 +1,61 @@
+{
+  "data": "NAB realAWSCloudwatch/ec2_cpu_utilization_5f5533 (5-minute CPU %, 14 days)",
+  "rows": 4032,
+  "windows": {
+    "train": 2523,
+    "calibration": 594,
+    "test": 594
+  },
+  "periods": {
+    "calibration": [
+      "2014-02-24 09:35:00",
+      "2014-02-26 11:55:00"
+    ],
+    "test": [
+      "2014-02-26 12:00:00",
+      "2014-02-28 14:20:00"
+    ]
+  },
+  "results": {
+    "calibration": {
+      "Naive": {
+        "mae": 1.7844358682632446,
+        "rmse": 2.9997591972351074
+      },
+      "Seasonal naive": {
+        "mae": 3.434009075164795,
+        "rmse": 4.698789119720459
+      },
+      "LSTM": {
+        "mae": 1.333029866218567,
+        "rmse": 2.2786314487457275
+      }
+    },
+    "test": {
+      "Naive": {
+        "mae": 1.0605815649032593,
+        "rmse": 1.3755792379379272
+      },
+      "Seasonal naive": {
+        "mae": 0.7295542359352112,
+        "rmse": 0.9420282244682312
+      },
+      "LSTM": {
+        "mae": 0.7531787753105164,
+        "rmse": 1.0292997360229492
+      }
+    }
+  },
+  "intervals": {
+    "static": {
+      "radius": 6.671634674072266,
+      "coverage": 1.0
+    },
+    "rolling": {
+      "mean_radius": 2.9598247643673057,
+      "coverage": 0.9175084175084175
+    }
+  },
+  "live_radius": 2.8261489868164062,
+  "target_coverage": 0.9
+}
